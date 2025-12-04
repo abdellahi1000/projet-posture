@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouvements – Posture Santé</title>
+    <link rel="stylesheet" href="../public/css/mouvements.css">
+</head>
+<body>
+
+<header>
+    <h1>Mouvements sportifs</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="login.html">Déconnexion</a>
+    </nav>
+</header>
+
+<main class="movement-grid">
+
+    <div class="movement-card">
+        <img src="../public/images/squat.png" alt="Squat">
+        <h3>Squat</h3>
+        <button onclick="showMovement('squat')">Voir mouvement</button>
+    </div>
+
+    <div class="movement-card">
+        <img src="../public/images/pompes.png" alt="Pompes">
+        <h3>Pompes</h3>
+        <button onclick="showMovement('pompes')">Voir mouvement</button>
+    </div>
+
+    <div class="movement-card">
+        <img src="../public/images/yoga.png" alt="Yoga">
+        <h3>Yoga</h3>
+        <button onclick="showMovement('yoga')">Voir mouvement</button>
+    </div>
+
+</main>
+
+<!-- Modal mouvement -->
+<div id="movementModal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <h2 id="movementTitle"></h2>
+        <img id="movementImage" />
+        <p id="movementText"></p>
+    </div>
+</div>
+
+<script src="../public/js/movements.js"></script>
+
+</body>
+</html>
